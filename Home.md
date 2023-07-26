@@ -4,6 +4,8 @@
 
 애자일 방법론의 원칙에 따라 사양이 지속적으로 추가되고 변경되면서 프로젝트가 점진적으로 확장되며 프로젝트는 아래와 같이 관리됩니다.
 
+[REST API 문서](https://github.com/MUJIMERGE/PickwordSell_Backend/wiki/REST-API)
+
 # PWSAND
 
 ## PROTO
